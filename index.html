@@ -1,0 +1,1432 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gowsick K - Digital Marketing Professional Portfolio. Specializing in SEO, Google Ads, Meta Ads, Performance Marketing, and Growth Strategies.">
+  <meta name="keywords" content="Gowsick K, Digital Marketing, SEO, Google Ads, Meta Ads, PPC, Performance Marketing, Bangalore, Portfolio">
+  <meta name="author" content="Gowsick K">
+  <title>Gowsick K | Digital Marketing Professional & Growth Strategist</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230B1020'/><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' fill='%23FFC107' font-family='sans-serif' font-weight='900' font-size='42'>GK</text></svg>">
+</head>
+<body>
+  <!-- Ambient Liquid Morphism Background Elements -->
+  <div class="ambient-background" aria-hidden="true">
+    <canvas id="particle-canvas"></canvas>
+    <div class="liquid-blob blob-1"></div>
+    <div class="liquid-blob blob-2"></div>
+    <div class="liquid-blob blob-3"></div>
+    <div class="liquid-blob blob-4"></div>
+    <div class="ambient-glow glow-top"></div>
+    <div class="ambient-glow glow-bottom"></div>
+  </div>
+
+  <!-- Mouse Spotlight Glow -->
+  <div id="cursor-glow" class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Mobile Top Bar -->
+  <header class="mobile-header">
+    <a href="#hero" class="mobile-logo">
+      <span class="logo-box">GK</span>
+      <span class="logo-text">Gowsick K</span>
+    </a>
+    <button id="mobile-menu-btn" class="mobile-menu-toggle" aria-label="Toggle navigation menu">
+      <i class="fa-solid fa-bars-staggered"></i>
+    </button>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer">
+    <div class="drawer-header">
+      <div class="mobile-logo">
+        <span class="logo-box">GK</span>
+        <span class="logo-text">Gowsick K</span>
+      </div>
+      <button id="drawer-close-btn" class="drawer-close" aria-label="Close navigation menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <nav class="drawer-nav">
+      <a href="#hero" class="drawer-link active"><i class="fa-solid fa-house"></i> Home</a>
+      <a href="#about" class="drawer-link"><i class="fa-solid fa-user"></i> About</a>
+      <a href="#education" class="drawer-link"><i class="fa-solid fa-graduation-cap"></i> Education</a>
+      <a href="#experience" class="drawer-link"><i class="fa-solid fa-briefcase"></i> Experience</a>
+      <a href="#expertise" class="drawer-link"><i class="fa-solid fa-chart-line"></i> Expertise</a>
+      <a href="#services" class="drawer-link"><i class="fa-solid fa-layer-group"></i> Services</a>
+      <a href="#portfolio" class="drawer-link"><i class="fa-solid fa-folder-open"></i> Portfolio</a>
+      <a href="#contact" class="drawer-link"><i class="fa-solid fa-envelope"></i> Contact</a>
+    </nav>
+    <div class="drawer-footer">
+      <a href="assets/Gowsick_K_Resume.pdf" download="Gowsick_K_Resume.pdf" class="btn btn-gold w-full">
+        <i class="fa-solid fa-download"></i> Download Resume
+      </a>
+    </div>
+  </div>
+
+  <!-- Main App Layout Structure -->
+  <div class="app-layout">
+
+    <!-- Left Fixed Glassmorphic Sidebar -->
+    <aside class="dashboard-sidebar" id="sidebar">
+      <div class="sidebar-inner">
+        <!-- Sidebar Brand Logo -->
+        <div class="sidebar-brand">
+          <a href="#hero" class="brand-link">
+            <div class="brand-logo-container">
+              <span class="brand-logo-badge">GK</span>
+              <div class="logo-pulse-ring"></div>
+            </div>
+            <div class="brand-meta">
+              <h2 class="brand-name">Gowsick K</h2>
+              <span class="brand-role"><i class="fa-solid fa-circle status-dot"></i> Available for Hire</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Navigation Menu -->
+        <nav class="sidebar-nav">
+          <ul class="nav-list">
+            <li class="nav-item">
+              <a href="#hero" class="nav-link active" data-section="hero">
+                <span class="nav-icon"><i class="fa-solid fa-house"></i></span>
+                <span class="nav-label">Home</span>
+                <span class="nav-active-pill"></span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="#about" class="nav-link" data-section="about">
+                <span class="nav-icon"><i class="fa-solid fa-user"></i></span>
+                <span class="nav-label">About</span>
+                <span class="nav-active-pill"></span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="#education" class="nav-link" data-section="education">
+                <span class="nav-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+                <span class="nav-label">Education</span>
+                <span class="nav-active-pill"></span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="#experience" class="nav-link" data-section="experience">
+                <span class="nav-icon"><i class="fa-solid fa-briefcase"></i></span>
+                <span class="nav-label">Experience</span>
+                <span class="nav-active-pill"></span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="#expertise" class="nav-link" data-section="expertise">
+                <span class="nav-icon"><i class="fa-solid fa-chart-line"></i></span>
+                <span class="nav-label">Expertise</span>
+                <span class="nav-active-pill"></span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="#services" class="nav-link" data-section="services">
+                <span class="nav-icon"><i class="fa-solid fa-layer-group"></i></span>
+                <span class="nav-label">Services</span>
+                <span class="nav-active-pill"></span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="#portfolio" class="nav-link" data-section="portfolio">
+                <span class="nav-icon"><i class="fa-solid fa-folder-open"></i></span>
+                <span class="nav-label">Portfolio</span>
+                <span class="nav-active-pill"></span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="#contact" class="nav-link" data-section="contact">
+                <span class="nav-icon"><i class="fa-solid fa-envelope"></i></span>
+                <span class="nav-label">Contact</span>
+                <span class="nav-active-pill"></span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Sidebar Footer Action & Socials -->
+        <div class="sidebar-bottom">
+          <!-- Social Icons Glass Bar -->
+          <div class="sidebar-socials">
+            <a href="https://linkedin.com/in/gowsick-k" target="_blank" rel="noopener noreferrer" class="social-btn" title="LinkedIn" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/Gowsickk05" target="_blank" rel="noopener noreferrer" class="social-btn" title="GitHub" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="mailto:gowsick2004@gmail.com" class="social-btn" title="Email" aria-label="Email">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn" title="Instagram" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+          </div>
+
+          <!-- Download Resume Button -->
+          <div class="sidebar-cta-wrap">
+            <a href="assets/Gowsick_K_Resume.pdf" download="Gowsick_K_Resume.pdf" class="btn-download-resume" id="sidebar-download-btn">
+              <span class="btn-icon"><i class="fa-solid fa-file-arrow-down"></i></span>
+              <span class="btn-text">Download Resume</span>
+              <span class="btn-glow-layer"></span>
+            </a>
+            <button type="button" class="btn-preview-resume" id="btn-preview-resume-sidebar" title="Preview Resume in Modal">
+              <i class="fa-regular fa-eye"></i> Preview
+            </button>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="dashboard-main">
+
+      <!-- ================= HERO SECTION ================= -->
+      <section id="hero" class="dashboard-section hero-section">
+        <div class="hero-container">
+          
+          <!-- Left Hero Column: Content & Analytics -->
+          <div class="hero-content">
+            <!-- Badge -->
+            <div class="hero-badge reveal-item">
+              <span class="badge-dot"></span>
+              <span class="badge-text">Digital Marketing Professional</span>
+            </div>
+
+            <!-- Main Heading -->
+            <h1 class="hero-title reveal-item">
+              Hi, I'm <span class="gradient-text-gold">GOWSICK K</span> <span class="waving-hand">👋</span>
+            </h1>
+
+            <!-- Sub Heading -->
+            <h2 class="hero-subtitle reveal-item">
+              Transforming Data Into Growth Through Digital Marketing, SEO & Performance Advertising
+            </h2>
+
+            <!-- Description -->
+            <p class="hero-description reveal-item">
+              A growth-focused Digital Marketing professional with expertise in <strong>SEO, Google Ads, Meta Ads,</strong> and performance marketing, dedicated to transforming data into impactful marketing strategies. Passionate about building meaningful digital experiences, optimizing campaigns, and driving measurable business growth through creativity, analytics, and innovation.
+            </p>
+
+            <!-- Hero Action Buttons -->
+            <div class="hero-actions reveal-item">
+              <a href="#contact" class="btn btn-gold btn-lg">
+                <span>Let's Connect</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <a href="assets/Gowsick_K_Resume.pdf" download="Gowsick_K_Resume.pdf" class="btn btn-glass btn-lg">
+                <i class="fa-solid fa-download"></i>
+                <span>Download Resume</span>
+              </a>
+              <button class="btn btn-glass-icon btn-lg" id="hero-preview-resume-btn" title="Quick Preview Resume">
+                <i class="fa-solid fa-eye"></i>
+                <span>Preview CV</span>
+              </button>
+            </div>
+
+            <!-- Quick Metrics Overview Strip -->
+            <div class="hero-stats-strip reveal-item">
+              <div class="stat-pill">
+                <div class="stat-pill-icon"><i class="fa-solid fa-layer-group"></i></div>
+                <div class="stat-pill-info">
+                  <span class="stat-num" data-counter="20">20+</span>
+                  <span class="stat-name">Projects</span>
+                </div>
+              </div>
+              <div class="stat-pill">
+                <div class="stat-pill-icon"><i class="fa-solid fa-rocket"></i></div>
+                <div class="stat-pill-info">
+                  <span class="stat-num" data-counter="25">25+</span>
+                  <span class="stat-name">Campaigns</span>
+                </div>
+              </div>
+              <div class="stat-pill">
+                <div class="stat-pill-icon"><i class="fa-solid fa-face-smile"></i></div>
+                <div class="stat-pill-info">
+                  <span class="stat-num" data-counter="10">10+</span>
+                  <span class="stat-name">Happy Clients</span>
+                </div>
+              </div>
+              <div class="stat-pill">
+                <div class="stat-pill-icon"><i class="fa-solid fa-trophy"></i></div>
+                <div class="stat-pill-info">
+                  <span class="stat-num" data-counter="2">2+</span>
+                  <span class="stat-name">Yrs Experience</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right Hero Column: Profile Card, Liquid Blob & Floating Widgets -->
+          <div class="hero-visual reveal-item">
+            <div class="profile-stage">
+              
+              <!-- Liquid Morph Gold Blob Background -->
+              <div class="profile-liquid-blob" aria-hidden="true"></div>
+              
+              <!-- Profile Card with Neomorphic / Glass Border -->
+              <div class="profile-card tilt-element">
+                <div class="profile-image-wrap">
+                  <img src="assets/profile.jpg" alt="Gowsick K - Digital Marketing Professional" class="profile-img" loading="eager">
+                  <div class="profile-image-overlay"></div>
+                </div>
+
+                <!-- Growth Focused Badge -->
+                <div class="floating-badge badge-growth-focused">
+                  <div class="badge-icon-wrap">
+                    <i class="fa-solid fa-chart-line"></i>
+                  </div>
+                  <div class="badge-content">
+                    <span class="badge-title">Growth Focused</span>
+                    <span class="badge-sub">Data-Driven ROI</span>
+                  </div>
+                </div>
+
+                <!-- Floating Analytics Card 1: Campaign Reach -->
+                <div class="floating-card card-reach tilt-element">
+                  <div class="f-card-header">
+                    <span class="f-card-title">Campaign Reach</span>
+                    <span class="f-card-badge positive">+32% <i class="fa-solid fa-arrow-trend-up"></i></span>
+                  </div>
+                  <div class="f-card-value">128K</div>
+                  <div class="f-card-bar">
+                    <div class="f-bar-fill" style="width: 78%;"></div>
+                  </div>
+                </div>
+
+                <!-- Floating Analytics Card 2: Growth Rate -->
+                <div class="floating-card card-growth tilt-element">
+                  <div class="f-card-header">
+                    <span class="f-card-title">Growth Rate</span>
+                    <i class="fa-solid fa-bolt text-gold"></i>
+                  </div>
+                  <div class="f-card-value-row">
+                    <span class="f-card-value">78%</span>
+                    <span class="f-card-mini-chart">▲ High Surge</span>
+                  </div>
+                </div>
+
+                <!-- Floating Analytics Card 3: Leads Generated -->
+                <div class="floating-card card-leads tilt-element">
+                  <div class="f-card-header">
+                    <span class="f-card-title">Leads Generated</span>
+                    <span class="f-card-badge positive">+45%</span>
+                  </div>
+                  <div class="f-card-value">2.4K</div>
+                  <span class="f-card-sub">Qualified Prospects</span>
+                </div>
+
+              </div>
+
+              <!-- Extra Dashboard Widgets (Side Pillars) -->
+              <div class="profile-side-widgets">
+                <!-- Quote Widget -->
+                <div class="glass-widget quote-widget">
+                  <i class="fa-solid fa-quote-left quote-icon"></i>
+                  <p class="quote-text">
+                    "Marketing is no longer about the stuff you make, but the stories you tell."
+                  </p>
+                  <span class="quote-author">— Seth Godin</span>
+                </div>
+
+                <!-- Today's Focus Widget -->
+                <div class="glass-widget focus-widget">
+                  <div class="focus-header">
+                    <span class="focus-title"><i class="fa-solid fa-crosshairs"></i> Today's Focus</span>
+                    <span class="focus-pct">75%</span>
+                  </div>
+                  <ul class="focus-list">
+                    <li class="done"><i class="fa-solid fa-circle-check"></i> SEO Audit & Technical Fixes</li>
+                    <li class="done"><i class="fa-solid fa-circle-check"></i> Google Ads ROAS Optimization</li>
+                    <li class="pending"><i class="fa-solid fa-circle-notch fa-spin"></i> Meta Ad Creative Scaling</li>
+                  </ul>
+                  <div class="focus-progress-track">
+                    <div class="focus-progress-fill" style="width: 75%;"></div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ================= ABOUT SECTION ================= -->
+      <section id="about" class="dashboard-section section-padding">
+        <div class="section-header reveal-item">
+          <div class="section-subtitle">
+            <span class="pill-dot"></span> Profile Overview
+          </div>
+          <h2 class="section-title">About <span class="gradient-text-gold">Me</span></h2>
+          <p class="section-desc">
+            Bridging technical precision and creative marketing instincts to drive quantifiable revenue.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Main About Card -->
+          <div class="about-bio-card glass-panel reveal-item">
+            <div class="bio-header">
+              <div class="bio-avatar-sm">
+                <img src="assets/profile.jpg" alt="Gowsick K">
+              </div>
+              <div>
+                <h3 class="bio-name">Gowsick K</h3>
+                <p class="bio-tagline">Digital Marketing Strategist & Performance Specialist</p>
+              </div>
+            </div>
+            <div class="bio-body">
+              <p>
+                Passionate <strong>Digital Marketing professional</strong> with specialized expertise in <strong>SEO, Google Ads (PPC), Meta Ads,</strong> and systematic lead generation. Dedicated to creating data-driven strategies that increase brand visibility and deliver measurable business growth.
+              </p>
+              <p>
+                With a strong technical foundation in <strong>Computer Science and Engineering</strong>, I uniquely approach marketing with an analytical mindset—optimizing marketing funnels, automating reporting pipelines, and leveraging conversion rate optimization (CRO) to maximize return on ad spend (ROAS).
+              </p>
+            </div>
+
+            <!-- Core Pillars -->
+            <div class="about-pillars">
+              <div class="pillar-item">
+                <div class="pillar-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                <div>
+                  <h4>Data-Driven SEO</h4>
+                  <p>Keyword architecture, technical audits, and organic ranking dominance.</p>
+                </div>
+              </div>
+              <div class="pillar-item">
+                <div class="pillar-icon"><i class="fa-solid fa-bullseye"></i></div>
+                <div>
+                  <h4>Paid Acquisition</h4>
+                  <p>Targeted PPC and social ad campaigns engineered for maximum ROI.</p>
+                </div>
+              </div>
+              <div class="pillar-item">
+                <div class="pillar-icon"><i class="fa-solid fa-funnel-dollar"></i></div>
+                <div>
+                  <h4>Conversion Optimization</h4>
+                  <p>Streamlined funnels, compelling copy, and high-impact lead magnets.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- About Statistics & Quick Contact Cards -->
+          <div class="about-sidebar-col reveal-item">
+            <!-- 3 Stat Cards -->
+            <div class="stats-cards-grid">
+              <div class="stat-card glass-panel tilt-element">
+                <div class="stat-card-icon"><i class="fa-solid fa-briefcase"></i></div>
+                <div class="stat-card-number" data-counter="2">2+</div>
+                <div class="stat-card-label">Years Experience</div>
+                <div class="stat-card-sub">In Digital & Growth Marketing</div>
+              </div>
+              <div class="stat-card glass-panel tilt-element">
+                <div class="stat-card-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                <div class="stat-card-number" data-counter="20">20+</div>
+                <div class="stat-card-label">Projects Completed</div>
+                <div class="stat-card-sub">SEO, PPC, Web & Social</div>
+              </div>
+              <div class="stat-card glass-panel tilt-element">
+                <div class="stat-card-icon"><i class="fa-solid fa-users"></i></div>
+                <div class="stat-card-number" data-counter="10">10+</div>
+                <div class="stat-card-label">Happy Clients</div>
+                <div class="stat-card-sub">Across diverse industries</div>
+              </div>
+            </div>
+
+            <!-- Quick Info Glass Widget -->
+            <div class="quick-contact-widget glass-panel">
+              <h4 class="widget-heading"><i class="fa-solid fa-id-card"></i> Contact Information</h4>
+              <ul class="quick-contact-list">
+                <li>
+                  <span class="q-label"><i class="fa-solid fa-envelope"></i> Email:</span>
+                  <a href="mailto:gowsick2004@gmail.com" class="q-val">gowsick2004@gmail.com</a>
+                  <button class="copy-btn" data-copy="gowsick2004@gmail.com" title="Copy email"><i class="fa-regular fa-copy"></i></button>
+                </li>
+                <li>
+                  <span class="q-label"><i class="fa-solid fa-phone"></i> Phone:</span>
+                  <a href="tel:+919894915389" class="q-val">+91 9894915389</a>
+                  <button class="copy-btn" data-copy="+919894915389" title="Copy phone"><i class="fa-regular fa-copy"></i></button>
+                </li>
+                <li>
+                  <span class="q-label"><i class="fa-solid fa-location-dot"></i> Location:</span>
+                  <span class="q-val">Bangalore, Karnataka, India</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= EDUCATION SECTION ================= -->
+      <section id="education" class="dashboard-section section-padding">
+        <div class="section-header reveal-item">
+          <div class="section-subtitle">
+            <span class="pill-dot"></span> Academic Milestones
+          </div>
+          <h2 class="section-title">Education <span class="gradient-text-gold">Timeline</span></h2>
+          <p class="section-desc">
+            Foundational computer science principles combined with modern digital analytical training.
+          </p>
+        </div>
+
+        <div class="timeline-container">
+          <div class="timeline-line"></div>
+
+          <!-- Timeline Item 1 -->
+          <div class="timeline-card reveal-item">
+            <div class="timeline-node">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <div class="timeline-content glass-panel tilt-element">
+              <div class="timeline-header">
+                <span class="timeline-badge">2022 – 2026</span>
+                <span class="timeline-tag">Undergraduate Degree</span>
+              </div>
+              <h3 class="timeline-degree">Bachelor of Computer Science and Engineering</h3>
+              <h4 class="timeline-institution">
+                <i class="fa-solid fa-building-columns"></i> Adhiyamaan College Of Engineering
+              </h4>
+              <p class="timeline-desc">
+                Engaged in comprehensive studies covering Data Structures, Web Technologies, Database Systems, Cloud Computing, and Algorithmic Thinking. Blended engineering logic with digital growth marketing strategies and consumer data analysis.
+              </p>
+              <div class="timeline-skills">
+                <span>Computer Science</span>
+                <span>Data Analytics</span>
+                <span>Web Architecture</span>
+                <span>Algorithms</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2 -->
+          <div class="timeline-card reveal-item">
+            <div class="timeline-node">
+              <i class="fa-solid fa-school"></i>
+            </div>
+            <div class="timeline-content glass-panel tilt-element">
+              <div class="timeline-header">
+                <span class="timeline-badge">2022</span>
+                <span class="timeline-tag">Higher Secondary</span>
+              </div>
+              <h3 class="timeline-degree">Higher Secondary Course (HSC)</h3>
+              <h4 class="timeline-institution">
+                <i class="fa-solid fa-building-columns"></i> Sengunthar Matric Higher Secondary School
+              </h4>
+              <p class="timeline-desc">
+                Completed secondary education with rigorous focus on Computer Science, Mathematics, and Physics, establishing strong quantitative problem-solving skills.
+              </p>
+              <div class="timeline-skills">
+                <span>Mathematics</span>
+                <span>Computer Science</span>
+                <span>Physics</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 3 -->
+          <div class="timeline-card reveal-item">
+            <div class="timeline-node">
+              <i class="fa-solid fa-book-open"></i>
+            </div>
+            <div class="timeline-content glass-panel tilt-element">
+              <div class="timeline-header">
+                <span class="timeline-badge">2020</span>
+                <span class="timeline-tag">Secondary School</span>
+              </div>
+              <h3 class="timeline-degree">Secondary School Course (SSLC)</h3>
+              <h4 class="timeline-institution">
+                <i class="fa-solid fa-building-columns"></i> Sengunthar Matric Higher Secondary School
+              </h4>
+              <p class="timeline-desc">
+                Graduated with distinction across core science and mathematics curriculums, building early digital literacy and analytical reasoning.
+              </p>
+              <div class="timeline-skills">
+                <span>Science</span>
+                <span>Mathematics</span>
+                <span>General Aptitude</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ================= EXPERIENCE SECTION ================= -->
+      <section id="experience" class="dashboard-section section-padding">
+        <div class="section-header reveal-item">
+          <div class="section-subtitle">
+            <span class="pill-dot"></span> Professional Career
+          </div>
+          <h2 class="section-title">Work <span class="gradient-text-gold">Experience</span></h2>
+          <p class="section-desc">
+            Hands-on professional experience building real-world digital web solutions and user interfaces.
+          </p>
+        </div>
+
+        <div class="experience-container reveal-item">
+          <div class="experience-card glass-panel tilt-element">
+            <div class="exp-header-wrap">
+              <div class="exp-role-info">
+                <div class="exp-company-badge">
+                  <i class="fa-solid fa-code"></i>
+                </div>
+                <div>
+                  <h3 class="exp-role-title">Frontend Web Development Intern</h3>
+                  <h4 class="exp-company-name">Peps Tech – DevSkillHub</h4>
+                </div>
+              </div>
+              <div class="exp-duration-badge">
+                <i class="fa-regular fa-calendar-days"></i> Feb 2026 – Apr 2026
+              </div>
+            </div>
+
+            <div class="exp-body">
+              <p class="exp-desc">
+                Built responsive web interfaces and contributed directly to the <strong>BookBazzar</strong> project using HTML, CSS, JavaScript, and Bootstrap. Improved website responsiveness, UI consistency, and overall user experience while collaborating in an agile development environment.
+              </p>
+
+              <div class="exp-highlights">
+                <div class="highlight-item">
+                  <i class="fa-solid fa-circle-check text-gold"></i>
+                  <span>Engineered mobile-first, fluid responsive UI components for the BookBazzar platform.</span>
+                </div>
+                <div class="highlight-item">
+                  <i class="fa-solid fa-circle-check text-gold"></i>
+                  <span>Optimized frontend rendering speed and reduced layout shifts to enhance Core Web Vitals.</span>
+                </div>
+                <div class="highlight-item">
+                  <i class="fa-solid fa-circle-check text-gold"></i>
+                  <span>Collaborated with cross-functional teams to integrate clean UI patterns and intuitive navigation.</span>
+                </div>
+              </div>
+
+              <!-- Technology Tags -->
+              <div class="exp-tech-stack">
+                <span class="tech-tag"><i class="fa-brands fa-html5"></i> HTML5</span>
+                <span class="tech-tag"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+                <span class="tech-tag"><i class="fa-brands fa-js"></i> JavaScript</span>
+                <span class="tech-tag"><i class="fa-brands fa-bootstrap"></i> Bootstrap</span>
+                <span class="tech-tag"><i class="fa-solid fa-compass-drafting"></i> UI/UX Design</span>
+                <span class="tech-tag"><i class="fa-brands fa-git-alt"></i> Git Version Control</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= EXPERTISE & SKILLS SECTION ================= -->
+      <section id="expertise" class="dashboard-section section-padding">
+        <div class="section-header reveal-item">
+          <div class="section-subtitle">
+            <span class="pill-dot"></span> Core Competencies
+          </div>
+          <h2 class="section-title">Digital Marketing <span class="gradient-text-gold">Expertise</span></h2>
+          <p class="section-desc">
+            Deep domain proficiencies across performance marketing, SEO, paid ads, analytics, and tool ecosystems.
+          </p>
+        </div>
+
+        <!-- Skills Bars Grid -->
+        <div class="skills-grid reveal-item">
+          
+          <div class="skill-card glass-panel">
+            <div class="skill-header">
+              <div class="skill-info">
+                <span class="skill-icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+                <span class="skill-title">SEO & SEM</span>
+              </div>
+              <span class="skill-percent" data-target="90">90%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-progress" style="--target-width: 90%;"></div>
+            </div>
+            <span class="skill-note">Technical SEO, On-Page, Link Building & Search Intent</span>
+          </div>
+
+          <div class="skill-card glass-panel">
+            <div class="skill-header">
+              <div class="skill-info">
+                <span class="skill-icon"><i class="fa-brands fa-google"></i></span>
+                <span class="skill-title">Google Ads (PPC)</span>
+              </div>
+              <span class="skill-percent" data-target="88">88%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-progress" style="--target-width: 88%;"></div>
+            </div>
+            <span class="skill-note">Search, Performance Max, Display & Keyword Bidding</span>
+          </div>
+
+          <div class="skill-card glass-panel">
+            <div class="skill-header">
+              <div class="skill-info">
+                <span class="skill-icon"><i class="fa-brands fa-meta"></i></span>
+                <span class="skill-title">Meta Ads</span>
+              </div>
+              <span class="skill-percent" data-target="85">85%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-progress" style="--target-width: 85%;"></div>
+            </div>
+            <span class="skill-note">Audience Retargeting, Pixel Setup & Creative Testing</span>
+          </div>
+
+          <div class="skill-card glass-panel">
+            <div class="skill-header">
+              <div class="skill-info">
+                <span class="skill-icon"><i class="fa-solid fa-share-nodes"></i></span>
+                <span class="skill-title">Social Media Marketing</span>
+              </div>
+              <span class="skill-percent" data-target="87">87%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-progress" style="--target-width: 87%;"></div>
+            </div>
+            <span class="skill-note">Community Engagement, Brand Storytelling & Virality</span>
+          </div>
+
+          <div class="skill-card glass-panel">
+            <div class="skill-header">
+              <div class="skill-info">
+                <span class="skill-icon"><i class="fa-solid fa-pen-nib"></i></span>
+                <span class="skill-title">Content Marketing</span>
+              </div>
+              <span class="skill-percent" data-target="82">82%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-progress" style="--target-width: 82%;"></div>
+            </div>
+            <span class="skill-note">Copywriting, Landing Pages & Content Funnels</span>
+          </div>
+
+          <div class="skill-card glass-panel">
+            <div class="skill-header">
+              <div class="skill-info">
+                <span class="skill-icon"><i class="fa-solid fa-chart-pie"></i></span>
+                <span class="skill-title">Marketing Analytics</span>
+              </div>
+              <span class="skill-percent" data-target="88">88%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-progress" style="--target-width: 88%;"></div>
+            </div>
+            <span class="skill-note">GA4 Tracking, Funnel Drop-off Analysis & ROAS Tracking</span>
+          </div>
+
+          <div class="skill-card glass-panel col-span-2">
+            <div class="skill-header">
+              <div class="skill-info">
+                <span class="skill-icon"><i class="fa-solid fa-bullseye"></i></span>
+                <span class="skill-title">Lead Generation</span>
+              </div>
+              <span class="skill-percent" data-target="90">90%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-progress" style="--target-width: 90%;"></div>
+            </div>
+            <span class="skill-note">Inbound Attraction, Lead Magnet Strategy, CRM Nurturing & Cold Outreach</span>
+          </div>
+
+        </div>
+
+        <!-- ================= TOOLS & TECH SUB-SECTION ================= -->
+        <div class="sub-section-wrap reveal-item">
+          <h3 class="sub-section-title">
+            <i class="fa-solid fa-screwdriver-wrench text-gold"></i> Marketing & Growth Tools
+          </h3>
+          
+          <div class="tools-grid">
+            <!-- SEMrush -->
+            <div class="tool-card glass-panel tilt-element">
+              <div class="tool-icon-wrap icon-semrush">
+                <i class="fa-solid fa-chart-line"></i>
+              </div>
+              <h4 class="tool-name">SEMrush</h4>
+              <p class="tool-purpose">Keyword Research, Gap Analysis & Backlink Audits</p>
+              <div class="tool-proficiency">
+                <span class="dot active"></span>
+                <span class="dot active"></span>
+                <span class="dot active"></span>
+                <span class="dot active"></span>
+                <span class="dot active"></span>
+                <span class="tool-level">Advanced</span>
+              </div>
+            </div>
+
+            <!-- WordPress -->
+            <div class="tool-card glass-panel tilt-element">
+              <div class="tool-icon-wrap icon-wordpress">
+                <i class="fa-brands fa-wordpress"></i>
+              </div>
+              <h4 class="tool-name">WordPress</h4>
+              <p class="tool-purpose">CMS Management, SEO Plugins (Yoast/RankMath) & Landing Pages</p>
+              <div class="tool-proficiency">
+                <span class="dot active"></span>
+                <span class="dot active"></span>
+                <span class="dot active"></span>
+                <span class="dot active"></span>
+                <span class="dot active"></span>
+                <span class="tool-level">Mastery</span>
+              </div>
+            </div>
+
+            <!-- Canva -->
+            <div class="tool-card glass-panel tilt-element">
+              <div class="tool-icon-wrap icon-canva">
+                <i class="fa-solid fa-palette"></i>
+              </div>
+              <h4 class="tool-name">Canva</h4>
+              <p class="tool-purpose">Ad Creatives, High-CTR Banners & Social Asset Production</p>
+              <div class="tool-proficiency">
+                <span class="dot active"></span>
+                <span class="dot active"></span>
+                <span class="dot active"></span>
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="tool-level">Proficient</span>
+              </div>
+            </div>
+
+            <!-- Meta Ads Manager -->
+            <div class="tool-card glass-panel tilt-element">
+              <div class="tool-icon-wrap icon-meta">
+                <i class="fa-brands fa-meta"></i>
+              </div>
+              <h4 class="tool-name">Meta Ads Manager</h4>
+              <p class="tool-purpose">Campaign Architecture, Custom Audiences & Lookalikes</p>
+              <div class="tool-proficiency">
+                <span class="dot active"></span>
+                <span class="dot active"></span>
+                <span class="dot active"></span>
+                <span class="dot active"></span>
+                <span class="dot active"></span>
+                <span class="tool-level">Advanced</span>
+              </div>
+            </div>
+
+            <!-- Google Search Console -->
+            <div class="tool-card glass-panel tilt-element">
+              <div class="tool-icon-wrap icon-gsc">
+                <i class="fa-brands fa-google"></i>
+              </div>
+              <h4 class="tool-name">Google Search Console</h4>
+              <p class="tool-purpose">Sitemap Submission, Indexing, Core Web Vitals & CTR Analysis</p>
+              <div class="tool-proficiency">
+                <span class="dot active"></span>
+                <span class="dot active"></span>
+                <span class="dot active"></span>
+                <span class="dot active"></span>
+                <span class="dot active"></span>
+                <span class="tool-level">Expert</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= LANGUAGES SUB-SECTION ================= -->
+        <div class="sub-section-wrap reveal-item">
+          <h3 class="sub-section-title">
+            <i class="fa-solid fa-language text-gold"></i> Language Proficiencies
+          </h3>
+          
+          <div class="languages-grid">
+            
+            <!-- Language 1: English -->
+            <div class="language-card glass-panel tilt-element">
+              <div class="lang-circle-wrap">
+                <svg class="progress-ring" width="120" height="120">
+                  <circle class="progress-ring-circle-bg" stroke="rgba(255,255,255,0.08)" stroke-width="8" fill="transparent" r="50" cx="60" cy="60" />
+                  <circle class="progress-ring-circle" id="circle-english" stroke="#FFC107" stroke-width="8" stroke-dasharray="314.16" stroke-dashoffset="314.16" stroke-linecap="round" fill="transparent" r="50" cx="60" cy="60" />
+                </svg>
+                <div class="lang-pct-label">90%</div>
+              </div>
+              <div class="lang-info">
+                <h4 class="lang-title">English</h4>
+                <p class="lang-desc">Professional Working & Business Communication</p>
+              </div>
+            </div>
+
+            <!-- Language 2: Tamil -->
+            <div class="language-card glass-panel tilt-element">
+              <div class="lang-circle-wrap">
+                <svg class="progress-ring" width="120" height="120">
+                  <circle class="progress-ring-circle-bg" stroke="rgba(255,255,255,0.08)" stroke-width="8" fill="transparent" r="50" cx="60" cy="60" />
+                  <circle class="progress-ring-circle" id="circle-tamil" stroke="#FFC107" stroke-width="8" stroke-dasharray="314.16" stroke-dashoffset="314.16" stroke-linecap="round" fill="transparent" r="50" cx="60" cy="60" />
+                </svg>
+                <div class="lang-pct-label">95%</div>
+              </div>
+              <div class="lang-info">
+                <h4 class="lang-title">Tamil</h4>
+                <p class="lang-desc">Native Speaker & Full Professional Fluency</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </section>
+
+      <!-- ================= SERVICES SECTION ================= -->
+      <section id="services" class="dashboard-section section-padding">
+        <div class="section-header reveal-item">
+          <div class="section-subtitle">
+            <span class="pill-dot"></span> Solutions Provided
+          </div>
+          <h2 class="section-title">Digital Marketing <span class="gradient-text-gold">Expertise & Services</span></h2>
+          <p class="section-desc">
+            Tailored growth solutions crafted to elevate brand awareness, dominate search rankings, and accelerate customer conversion.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          
+          <!-- Service Card 1 -->
+          <div class="service-card glass-panel tilt-element reveal-item">
+            <div class="service-icon-box">
+              <i class="fa-solid fa-magnifying-glass-arrow-right"></i>
+            </div>
+            <h3 class="service-title">SEO Optimization</h3>
+            <p class="service-desc">
+              Comprehensive on-page, off-page, and technical SEO strategies designed to improve search visibility, capture organic search intent, and sustain top keyword positions.
+            </p>
+            <div class="service-features">
+              <span><i class="fa-solid fa-check text-gold"></i> Keyword Architecture</span>
+              <span><i class="fa-solid fa-check text-gold"></i> Core Web Vitals Fixes</span>
+              <span><i class="fa-solid fa-check text-gold"></i> Competitor Gap Analysis</span>
+            </div>
+            <a href="#contact" class="service-link">
+              <span>Request SEO Audit</span> <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <!-- Service Card 2 -->
+          <div class="service-card glass-panel tilt-element reveal-item">
+            <div class="service-icon-box">
+              <i class="fa-brands fa-google"></i>
+            </div>
+            <h3 class="service-title">Google Ads Campaigns</h3>
+            <p class="service-desc">
+              High-converting PPC, Search, and Performance Max ad campaigns configured with precise negative keyword lists, smart bidding, and laser-targeted ad copy.
+            </p>
+            <div class="service-features">
+              <span><i class="fa-solid fa-check text-gold"></i> Performance Max Setup</span>
+              <span><i class="fa-solid fa-check text-gold"></i> Conversion Rate Tracking</span>
+              <span><i class="fa-solid fa-check text-gold"></i> Negative Keyword Sculpting</span>
+            </div>
+            <a href="#contact" class="service-link">
+              <span>Launch PPC Campaign</span> <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <!-- Service Card 3 -->
+          <div class="service-card glass-panel tilt-element reveal-item">
+            <div class="service-icon-box">
+              <i class="fa-brands fa-meta"></i>
+            </div>
+            <h3 class="service-title">Meta Advertising</h3>
+            <p class="service-desc">
+              Multi-stage Facebook and Instagram ad funnels from upper-funnel storytelling to custom audience retargeting, maximizing Return on Ad Spend (ROAS).
+            </p>
+            <div class="service-features">
+              <span><i class="fa-solid fa-check text-gold"></i> Lookalike Audiences</span>
+              <span><i class="fa-solid fa-check text-gold"></i> Creative A/B Testing</span>
+              <span><i class="fa-solid fa-check text-gold"></i> Full Funnel Retargeting</span>
+            </div>
+            <a href="#contact" class="service-link">
+              <span>Scale Meta Ads</span> <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <!-- Service Card 4 -->
+          <div class="service-card glass-panel tilt-element reveal-item">
+            <div class="service-icon-box">
+              <i class="fa-solid fa-filter-circle-dollar"></i>
+            </div>
+            <h3 class="service-title">Lead Generation</h3>
+            <p class="service-desc">
+              End-to-end customer acquisition engines combining high-converting landing pages, lead capture funnels, email automation, and qualifying forms.
+            </p>
+            <div class="service-features">
+              <span><i class="fa-solid fa-check text-gold"></i> Landing Page CRO</span>
+              <span><i class="fa-solid fa-check text-gold"></i> Lead Magnet Strategy</span>
+              <span><i class="fa-solid fa-check text-gold"></i> Automated Nurturing</span>
+            </div>
+            <a href="#contact" class="service-link">
+              <span>Generate Leads</span> <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <!-- Service Card 5 -->
+          <div class="service-card glass-panel tilt-element reveal-item">
+            <div class="service-icon-box">
+              <i class="fa-solid fa-pen-fancy"></i>
+            </div>
+            <h3 class="service-title">Content Strategy</h3>
+            <p class="service-desc">
+              Value-driven content roadmaps, persuasive copywriting, and SEO-optimized editorial calendars that attract, educate, and convert ideal customer profiles.
+            </p>
+            <div class="service-features">
+              <span><i class="fa-solid fa-check text-gold"></i> Topic Cluster Modeling</span>
+              <span><i class="fa-solid fa-check text-gold"></i> Conversion Copywriting</span>
+              <span><i class="fa-solid fa-check text-gold"></i> Social Content Pillars</span>
+            </div>
+            <a href="#contact" class="service-link">
+              <span>Craft Content Strategy</span> <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <!-- Service Card 6 -->
+          <div class="service-card glass-panel tilt-element reveal-item">
+            <div class="service-icon-box">
+              <i class="fa-solid fa-chart-line"></i>
+            </div>
+            <h3 class="service-title">Marketing Analytics</h3>
+            <p class="service-desc">
+              Deep-dive performance tracking dashboards, multi-touch attribution analysis, and actionable insights to eliminate budget waste and double down on winners.
+            </p>
+            <div class="service-features">
+              <span><i class="fa-solid fa-check text-gold"></i> Custom GA4 Dashboards</span>
+              <span><i class="fa-solid fa-check text-gold"></i> Funnel Drop-off Tracking</span>
+              <span><i class="fa-solid fa-check text-gold"></i> Executive KPI Reports</span>
+            </div>
+            <a href="#contact" class="service-link">
+              <span>Setup Analytics</span> <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ================= FEATURED PROJECTS SECTION ================= -->
+      <section id="portfolio" class="dashboard-section section-padding">
+        <div class="section-header reveal-item">
+          <div class="section-subtitle">
+            <span class="pill-dot"></span> Proven Case Studies
+          </div>
+          <h2 class="section-title">Featured <span class="gradient-text-gold">Projects</span></h2>
+          <p class="section-desc">
+            Explore recent data-driven marketing campaigns and performance results delivered across various sectors.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          
+          <!-- Project 1: SEO Growth Campaign -->
+          <div class="project-card glass-panel tilt-element reveal-item" data-project="seo">
+            <div class="project-thumb-wrap">
+              <img src="assets/project-seo.jpg" alt="SEO Growth Campaign Mockup" class="project-thumb">
+              <div class="project-badge-tag"><i class="fa-solid fa-magnifying-glass"></i> SEO</div>
+              <div class="project-thumb-overlay">
+                <button class="btn btn-gold btn-sm view-project-btn" data-project="seo">
+                  <i class="fa-solid fa-eye"></i> View Case Study
+                </button>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">E-Commerce SEO Growth Campaign</h3>
+              <p class="project-desc">
+                Conducted an in-depth technical audit, site-speed overhaul, and keyword cluster strategy for an online retail brand to capture high-intent commercial searches.
+              </p>
+              
+              <!-- Metrics Showcase -->
+              <div class="project-metrics">
+                <div class="metric-item">
+                  <span class="metric-val text-gold">+152%</span>
+                  <span class="metric-label">Traffic Growth</span>
+                </div>
+                <div class="metric-item">
+                  <span class="metric-val text-gold">+89%</span>
+                  <span class="metric-label">Keyword Rankings</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: Google Ads Lead Generation -->
+          <div class="project-card glass-panel tilt-element reveal-item" data-project="googleads">
+            <div class="project-thumb-wrap">
+              <img src="assets/project-googleads.jpg" alt="Google Ads Lead Gen Mockup" class="project-thumb">
+              <div class="project-badge-tag"><i class="fa-brands fa-google"></i> Google Ads</div>
+              <div class="project-thumb-overlay">
+                <button class="btn btn-gold btn-sm view-project-btn" data-project="googleads">
+                  <i class="fa-solid fa-eye"></i> View Case Study
+                </button>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Google Ads Lead Generation Campaign</h3>
+              <p class="project-desc">
+                Restructured multi-location PPC search campaigns with high-intent negative keyword filtering and dedicated responsive landing page conversion funnels.
+              </p>
+              
+              <!-- Metrics Showcase -->
+              <div class="project-metrics">
+                <div class="metric-item">
+                  <span class="metric-val text-gold">+214%</span>
+                  <span class="metric-label">Conversion Rate</span>
+                </div>
+                <div class="metric-item">
+                  <span class="metric-val text-gold">-32%</span>
+                  <span class="metric-label">Cost Per Lead</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: Brand Awareness Campaign -->
+          <div class="project-card glass-panel tilt-element reveal-item" data-project="brand">
+            <div class="project-thumb-wrap">
+              <img src="assets/project-brand.jpg" alt="Brand Awareness Campaign Mockup" class="project-thumb">
+              <div class="project-badge-tag"><i class="fa-brands fa-meta"></i> Social Media</div>
+              <div class="project-thumb-overlay">
+                <button class="btn btn-gold btn-sm view-project-btn" data-project="brand">
+                  <i class="fa-solid fa-eye"></i> View Case Study
+                </button>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Brand Awareness & Engagement Campaign</h3>
+              <p class="project-desc">
+                Executed a multi-channel video storytelling and social retargeting campaign that unlocked viral social reach and community subscriber expansion.
+              </p>
+              
+              <!-- Metrics Showcase -->
+              <div class="project-metrics">
+                <div class="metric-item">
+                  <span class="metric-val text-gold">+180%</span>
+                  <span class="metric-label">Reach Expansion</span>
+                </div>
+                <div class="metric-item">
+                  <span class="metric-val text-gold">+95%</span>
+                  <span class="metric-label">Engagement Rate</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 4: Upcoming / CTA Card -->
+          <div class="project-card glass-panel project-cta-card tilt-element reveal-item">
+            <div class="cta-liquid-shape"></div>
+            <div class="project-cta-inner">
+              <div class="cta-sparkle-icon">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+              </div>
+              <h3 class="cta-card-title">More Projects Coming Soon!</h3>
+              <p class="cta-card-desc">
+                Currently optimizing new client campaigns across B2B SaaS, E-Commerce, and local enterprise growth.
+              </p>
+              <a href="#contact" class="btn btn-gold">
+                <span>Start Your Campaign</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ================= CONTACT SECTION ================= -->
+      <section id="contact" class="dashboard-section section-padding">
+        <div class="section-header reveal-item">
+          <div class="section-subtitle">
+            <span class="pill-dot"></span> Get In Touch
+          </div>
+          <h2 class="section-title">Let's Build Something <span class="gradient-text-gold">Impactful</span></h2>
+          <p class="section-desc">
+            Have a project, campaign, or marketing opportunity in mind? Reach out today and let's turn data into profitable growth.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          
+          <!-- Contact Direct Info Panel -->
+          <div class="contact-info-panel glass-panel reveal-item">
+            <h3 class="c-panel-title">Direct Connection</h3>
+            <p class="c-panel-desc">
+              Feel free to connect directly via email, phone, or LinkedIn. I am always open to exploring exciting opportunities and collaborative campaigns.
+            </p>
+
+            <div class="contact-cards-stack">
+              
+              <div class="contact-info-card">
+                <div class="c-icon-wrap"><i class="fa-solid fa-envelope"></i></div>
+                <div class="c-details">
+                  <span class="c-label">Email Address</span>
+                  <a href="mailto:gowsick2004@gmail.com" class="c-value">gowsick2004@gmail.com</a>
+                </div>
+                <button class="copy-btn" data-copy="gowsick2004@gmail.com" title="Copy to clipboard">
+                  <i class="fa-regular fa-copy"></i>
+                </button>
+              </div>
+
+              <div class="contact-info-card">
+                <div class="c-icon-wrap"><i class="fa-solid fa-phone"></i></div>
+                <div class="c-details">
+                  <span class="c-label">Direct Phone</span>
+                  <a href="tel:+919894915389" class="c-value">+91 9894915389</a>
+                </div>
+                <button class="copy-btn" data-copy="+919894915389" title="Copy to clipboard">
+                  <i class="fa-regular fa-copy"></i>
+                </button>
+              </div>
+
+              <div class="contact-info-card">
+                <div class="c-icon-wrap"><i class="fa-solid fa-location-dot"></i></div>
+                <div class="c-details">
+                  <span class="c-label">Location</span>
+                  <span class="c-value">Bangalore, Karnataka, India</span>
+                </div>
+              </div>
+
+              <div class="contact-info-card status-card">
+                <div class="c-icon-wrap status-pulse"><i class="fa-solid fa-bolt"></i></div>
+                <div class="c-details">
+                  <span class="c-label">Current Status</span>
+                  <span class="c-value text-gold font-semibold">Open for Freelance & Full-time Roles</span>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Social Links in Contact -->
+            <div class="contact-socials-wrap">
+              <span class="socials-label">Connect Online:</span>
+              <div class="contact-social-icons">
+                <a href="https://linkedin.com/in/gowsick-k" target="_blank" rel="noopener noreferrer" class="c-social-btn" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://github.com/Gowsickk05" target="_blank" rel="noopener noreferrer" class="c-social-btn" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="mailto:gowsick2004@gmail.com" class="c-social-btn" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="c-social-btn" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form Panel -->
+          <div class="contact-form-panel glass-panel reveal-item">
+            <h3 class="c-panel-title">Send a Message</h3>
+            <form id="contact-form" class="contact-form" novalidate>
+              
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="form-name" class="form-label">Your Name <span class="text-gold">*</span></label>
+                  <div class="input-wrap">
+                    <i class="fa-solid fa-user input-icon"></i>
+                    <input type="text" id="form-name" name="name" class="form-input" placeholder="e.g. Alex Morgan" required>
+                  </div>
+                  <span class="form-error-msg" id="name-error">Please enter your name</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="form-email" class="form-label">Your Email <span class="text-gold">*</span></label>
+                  <div class="input-wrap">
+                    <i class="fa-solid fa-envelope input-icon"></i>
+                    <input type="email" id="form-email" name="email" class="form-input" placeholder="e.g. alex@company.com" required>
+                  </div>
+                  <span class="form-error-msg" id="email-error">Please enter a valid email address</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="form-subject" class="form-label">Subject / Service Interested In <span class="text-gold">*</span></label>
+                <div class="input-wrap">
+                  <i class="fa-solid fa-tag input-icon"></i>
+                  <select id="form-subject" name="subject" class="form-input form-select" required>
+                    <option value="" disabled selected>Select a topic...</option>
+                    <option value="SEO Optimization">SEO Growth & Audit</option>
+                    <option value="Google Ads Campaign">Google Ads PPC Campaign</option>
+                    <option value="Meta Ads Management">Meta (FB & IG) Advertising</option>
+                    <option value="Lead Generation Funnel">Lead Generation Funnel</option>
+                    <option value="Full-Time / Freelance Role">Job Opportunity / Hiring</option>
+                    <option value="General Inquiry">General Discussion</option>
+                  </select>
+                </div>
+                <span class="form-error-msg" id="subject-error">Please select a subject</span>
+              </div>
+
+              <div class="form-group">
+                <label for="form-message" class="form-label">Message Details <span class="text-gold">*</span></label>
+                <div class="input-wrap textarea-wrap">
+                  <i class="fa-solid fa-message input-icon"></i>
+                  <textarea id="form-message" name="message" class="form-input form-textarea" rows="5" placeholder="Share key details about your project goals, budget, or timeline..." required></textarea>
+                </div>
+                <span class="form-error-msg" id="message-error">Please enter your message (min 10 characters)</span>
+              </div>
+
+              <button type="submit" id="submit-form-btn" class="btn btn-gold btn-lg w-full">
+                <span class="btn-text">Send Message</span>
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+
+            </form>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ================= FOOTER ================= -->
+      <footer class="dashboard-footer">
+        <div class="footer-container">
+          
+          <div class="footer-top">
+            <div class="footer-brand-col">
+              <a href="#hero" class="footer-logo">
+                <span class="logo-box">GK</span>
+                <span class="logo-text">Gowsick K</span>
+              </a>
+              <p class="footer-bio">
+                Digital Marketing Professional dedicated to transforming data into measurable business growth through SEO, Google Ads, Meta Ads, and full-funnel marketing strategies.
+              </p>
+              <div class="footer-socials">
+                <a href="https://linkedin.com/in/gowsick-k" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://github.com/Gowsickk05" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="mailto:gowsick2004@gmail.com" class="social-btn" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              </div>
+            </div>
+
+            <div class="footer-links-col">
+              <h4 class="footer-heading">Navigation</h4>
+              <ul class="footer-nav-list">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#expertise">Expertise</a></li>
+                <li><a href="#portfolio">Featured Projects</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-links-col">
+              <h4 class="footer-heading">Services</h4>
+              <ul class="footer-nav-list">
+                <li><a href="#services">SEO Optimization</a></li>
+                <li><a href="#services">Google Ads Campaigns</a></li>
+                <li><a href="#services">Meta Advertising</a></li>
+                <li><a href="#services">Lead Generation</a></li>
+                <li><a href="#services">Content Strategy</a></li>
+                <li><a href="#services">Marketing Analytics</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-contact-col">
+              <h4 class="footer-heading">Get in Touch</h4>
+              <ul class="footer-contact-info">
+                <li><i class="fa-solid fa-envelope text-gold"></i> <a href="mailto:gowsick2004@gmail.com">gowsick2004@gmail.com</a></li>
+                <li><i class="fa-solid fa-phone text-gold"></i> <a href="tel:+919894915389">+91 9894915389</a></li>
+                <li><i class="fa-solid fa-location-dot text-gold"></i> Bangalore, Karnataka</li>
+              </ul>
+              <div class="footer-resume-cta">
+                <a href="assets/Gowsick_K_Resume.pdf" download="Gowsick_K_Resume.pdf" class="btn btn-gold btn-sm">
+                  <i class="fa-solid fa-download"></i> Download Resume
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="footer-bottom">
+            <p class="copyright-text">
+              &copy; <span id="current-year">2026</span> <strong>Gowsick K</strong>. All rights reserved. Crafted with futuristic luxury UI/UX principles.
+            </p>
+            <div class="footer-back-top">
+              <a href="#hero" class="back-top-btn" title="Back to Top">
+                <span>Back to top</span> <i class="fa-solid fa-chevron-up"></i>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </footer>
+
+    </main>
+  </div>
+
+  <!-- ================= RESUME PREVIEW MODAL ================= -->
+  <div id="resume-modal" class="modal-overlay" aria-hidden="true">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="resume-modal-container glass-panel">
+      
+      <div class="modal-header">
+        <div class="modal-title-wrap">
+          <div class="modal-badge"><i class="fa-solid fa-file-pdf"></i></div>
+          <div>
+            <h3 class="modal-title">Gowsick K — Curriculum Vitae</h3>
+            <span class="modal-subtitle">Digital Marketing Professional • Bangalore, India</span>
+          </div>
+        </div>
+        <div class="modal-actions">
+          <a href="assets/Gowsick_K_Resume.pdf" download="Gowsick_K_Resume.pdf" class="btn btn-gold btn-sm" id="modal-download-btn">
+            <i class="fa-solid fa-download"></i> Download PDF
+          </a>
+          <button class="modal-close-btn" id="modal-close-btn" aria-label="Close modal">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="pdf-frame-wrapper">
+          <iframe src="assets/Gowsick_K_Resume.pdf#toolbar=1" class="resume-pdf-iframe" title="Gowsick K Resume PDF"></iframe>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <div class="modal-footer-info">
+          <i class="fa-solid fa-circle-check text-gold"></i> Verified Resume • Updated 2026
+        </div>
+        <div class="modal-footer-btns">
+          <button class="btn btn-glass btn-sm" id="modal-close-footer-btn">Close</button>
+          <a href="assets/Gowsick_K_Resume.pdf" download="Gowsick_K_Resume.pdf" class="btn btn-gold btn-sm">
+            <i class="fa-solid fa-download"></i> Download Resume
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ================= CASE STUDY DETAILS MODAL ================= -->
+  <div id="case-study-modal" class="modal-overlay" aria-hidden="true">
+    <div class="modal-backdrop" id="cs-modal-backdrop"></div>
+    <div class="case-study-modal-container glass-panel">
+      <div class="modal-header">
+        <div class="modal-title-wrap">
+          <div class="modal-badge"><i class="fa-solid fa-chart-line"></i></div>
+          <div>
+            <h3 class="modal-title" id="cs-title">Case Study Details</h3>
+            <span class="modal-subtitle" id="cs-category">Performance Campaign</span>
+          </div>
+        </div>
+        <button class="modal-close-btn" id="cs-modal-close-btn" aria-label="Close modal">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="modal-body" id="cs-content">
+        <!-- Dynamic content filled via JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification System -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Main JavaScript File -->
+  <script src="js/main.js"></script>
+</body>
+</html>
